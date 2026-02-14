@@ -135,4 +135,4 @@ A new column was created:
 
 ## Conclusion
 
-This project demonstrates the ability to perform end-to-end data analysis — from data cleaning and KPI definition to SQL querying and dashboard creation — delivering actionable business insights.
+This project demonstrates the ability to perform end-to-end data analysis from data cleaning and KPI definition to SQL querying and dashboard creation delivering actionable business insights.
